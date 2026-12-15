@@ -1139,5 +1139,37 @@
 				]
 			}
 		]
+	},
+	{
+		"type": "tokenize",
+		"input": "::part(one\ntwo)",
+		"expected": [
+			{
+				"name": "part",
+				"argument": "one\ntwo",
+				"type": "pseudo-element",
+				"content": "::part(one\ntwo)",
+				"pos": [
+					0,
+					15
+				]
+			}
+		]
+	},
+	{
+		"type": "tokenize",
+		"input": ":not(.a,\n.b)",
+		"expected": [
+			{
+				"name": "not",
+				"argument": ".a,\n.b",
+				"type": "pseudo-class",
+				"content": ":not(.a,\n.b)",
+				"pos": [
+					0,
+					12
+				]
+			}
+		]
 	}
 ]

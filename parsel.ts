@@ -40,7 +40,7 @@ const getArgumentPatternByType = (type: string) => {
 					'(?<argument>¶*)',
 					'(?<argument>.*)'
 				),
-				'gu'
+				'gsu'
 			);
 		default:
 			return TOKENS[type];
